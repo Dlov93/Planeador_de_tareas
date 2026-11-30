@@ -1,7 +1,8 @@
 
 
-const API_URL = "https://tu-url-del-backend.com/api/tasks";
-
+//const API_URL = "https://tu-url-del-backend.com/api/tasks";
+//const API_URL = "http://localhost:8080/api/tasks";
+const API_URL="https://planeador-tareas-back.onrender.com/api/tasks"
 // CLASE TASKMANAGER 
 class TaskManager {
   tasks = [];
